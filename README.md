@@ -6,6 +6,10 @@ It does not connect to external AI APIs.
 It does not send user input to any LLM or external service.
 It only generates local, copy-and-paste prompt text.
 
+These tools are small local-first experiments for designing AI workflows through semantic roles, not benchmarks or claims about model internals.
+
+これらのツールは、AIモデルの内部構造を断定するものではなく、意味的な役割分担によってAIワークフローを設計するためのローカル実験です。
+
 日本語：
 
 AI Role Assignment Matrix は、AIモデルごとの意味アトラクターに基づいて、業務ごとのAI配属を提案するローカルプロンプト生成ツールです。
@@ -121,6 +125,12 @@ Important legal, accounting, hiring, medical, safety, and security decisions mus
 NeuroState値はプロンプト設計用パラメータであり、生物学的測定値ではありません。
 
 法務、経理、採用、医療、安全、セキュリティに関わる重要判断は、必ず責任者または専門家が確認してください。
+
+## Related Projects
+
+- [NeuroState Writing Mixer](https://github.com/kagioneko/neurostate-writing-mixer): Local prompt generator for designing writing paths with NeuroState parameters.
+- [Multi-AI Tutor Prompts](https://github.com/kagioneko/neurostate-learning-prompts): Copy-and-paste prompt templates for learning workflows with multiple AI teacher roles.
+- [AI Role Assignment Matrix](https://github.com/kagioneko/ai-role-assignment-matrix): Assign AI models to business roles using semantic attractor and NeuroState hypotheses.
 
 ## License
 
